@@ -36,6 +36,10 @@ OS-azonosítót, de nem tartalmaznak teljes, tesztelt OS-verziómátrixot.
 Az Ubuntu-ág létezése nem igazolja minden Ubuntu/Pi-kombináció támogatását;
 az EEPROM-lépés más OS-ágon kimarad, Raspberry Pi OS használatát kérve.
 
+A V2 kézikönyv 12. oldalán 55 °C-hoz 10%-os ventilátorteljesítmény tartozik.
+A repó V2 telepítője új `/etc/argononed.conf` létrehozásakor 55 °C-hoz 30%-ot,
+60 °C-hoz 55%-ot és 65 °C-hoz 100%-ot ír. Meglévő fájl esetén megtartja a beállított értékeket.
+
 Futtatás előtt legyen működő internet, helyes rendszeridő, `bash`, `curl`,
 `wget`, `sudo`/rendszergazdai hozzáférés, `apt-get`/`dpkg-query` és `systemd`.
 A fő telepítők többek között `python3-libgpiod`, `python3-smbus` és `i2c-tools`
