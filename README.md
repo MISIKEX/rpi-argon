@@ -44,8 +44,9 @@ Futtatás előtt legyen működő internet, helyes rendszeridő, `bash`, `curl`,
 `wget`, `sudo`/rendszergazdai hozzáférés, `apt-get`/`dpkg-query` és `systemd`.
 A fő telepítők többek között `python3-libgpiod`, `python3-smbus` és `i2c-tools`
 csomagokat telepítenek, boot-/I²C-/soros konfigurációt módosítanak, majd Argon
-rendszerszolgáltatást indítanak. Az EEPROM-ág `apt-get update`,
-`apt-get upgrade -y` és `rpi-eeprom-update` parancsot is futtat.
+rendszerszolgáltatást indítanak. Mindkét `argon1.sh` és a külön `argon-eeprom.sh` is
+futtatja az `apt-get update`, `apt-get upgrade -y` és `rpi-eeprom-update` parancsokat,
+ha az OS azonosítója `raspbian` vagy `debian`, és létezik a `/usr/bin/rpi-eeprom-config`.
 A V3 kézikönyv az EEPROM-beállítás után, majd a vezérlőtelepítés után is újraindítást ír elő.
 A tényleges ventilátor-, gomb-, boot- és EEPROM-működés csak a célhardveren igazolható.
 
