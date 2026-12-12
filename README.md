@@ -8,14 +8,14 @@
 
 ---
 
-## Helyi fejlesztés natív Ubuntun
+## Helyi fejlesztés és ellenőrzés
 
-A fejlesztői munkafa `/home/misikex/Projektek/rpi-argon`, a munkaállomás natív Ubuntu 26.10 Desktop GNOME, `misikex` felhasználóval és `codex` gépnévvel. A grafikus Codexből a projekt gyökerében futtasd a natív Linux Git-, Bash-, Python- és statikus ellenőrzéseket. A napi fejlesztéshez nincs WSL- vagy PowerShell-köztes réteg; Windows csak távoli kliens lehet.
-
-A rendszer `/usr/bin/python3` interpreterét (Ubuntu Python 3.14.8) ne cseréld le. A külön `python3.15` az uv által kezelt CPython 3.15.2; szükséges helyi Python-függőséget elkülönített virtuális környezetbe telepíts. Ezek a munkaállomás eszközei, nem új minimumkövetelmények a Pi telepítőjéhez.
+A fejlesztői gépen csak a forrást olvasd és statikus ellenőrzéseket végezz.
+Linuxon a projekt gyökeréből használd a Git, a Bash és a Python 3 eszközeit.
+A helyi Python-függőségeket külön virtuális környezetbe telepítsd.
+A rendszer Pythonját hagyd érintetlenül. A Pi követelményeit az alábbi telepítési célok határozzák meg.
 
 A telepítő célja továbbra is a saját Raspberry Pi hardver. A teljes telepítőt ne futtasd a fejlesztői munkaállomáson: a Pi OS, boot-, GPIO-, kijelző-, Wayland- és eszközfüggő viselkedést csak a külön kijelölt céleszköz igazolhatja. Hardvertelepítő csak külön telepítési kérésre futtatható; a helyi klón létrehozása nem telepítési felhatalmazás.
-
 
 ## Telepítési célok és belépési pontok
 
@@ -65,8 +65,3 @@ töltenek le a `https://download.argon40.com` címről; az EEPROM-script innen k
 Az időellenőrzés a `http://worldtimeapi.org/api/ip.txt` szolgáltatást is használja.
 A gyártói letöltések nincsenek ebben a repóban verzióhoz vagy hashhez rögzítve:
 a klón önmagában nem teljes offline telepítő és nem garantál változatlan külső tartalmat.
-
-A natív Ubuntu fejlesztői környezet visszaállításához a
-[központi munkaállomás-helyreállítási útmutató](https://github.com/MISIKEX/server-admin-mcp/blob/main/.github/docs/WORKSTATION_REINSTALL.md)
-tartozik. A Pi hardvertelepítése ettől külön művelet; a munkaállomáson csak a forrás olvasása
-és statikus ellenőrzése végezhető.
