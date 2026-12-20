@@ -55,7 +55,10 @@ A tényleges ventilátor-, gomb-, boot- és EEPROM-működés csak a célhardver
 
 A `argon1-info` és `argon-eeprom-info` fájlok Bash-indítóreceptek:
 a megfelelő scriptet a GitHub `main` ágáról ideiglenes fájlba töltik,
-majd `sudo bash` alatt futtatják. Ellenőrzött helyi klón esetén a fenti
+majd `sudo bash` alatt futtatják. Az `EXIT` csapda kilépéskor csak az adott
+indító saját letöltését törli. Az `/etc/argon/` telepített segédprogramjait,
+az `/etc/argononed.conf` beállításait és a Pi bootfájljait frissítés után is
+őrizd meg. Ellenőrzött helyi klón esetén a fenti
 közvetlen belépési pontok használhatók.
 
 A fő telepítők további Python-/shellfájlokat, systemd-unitokat és képi asseteket
