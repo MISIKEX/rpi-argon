@@ -10,7 +10,8 @@
 
 ## Helyi fejlesztés és ellenőrzés
 
-A fejlesztői gépen csak a forrást olvasd és statikus ellenőrzéseket végezz.
+A fejlesztői gépen a kért forrásmódosításokat statikusan ellenőrizd.
+A Bash-szkriptek szintaxisát a `bash -n` paranccsal vizsgáld, végrehajtás nélkül.
 Linuxon a projekt gyökeréből használd a Git, a Bash és a Python 3 eszközeit.
 A helyi Python-függőségeket külön virtuális környezetbe telepítsd.
 A rendszer Pythonját hagyd érintetlenül. A Pi követelményeit az alábbi telepítési célok határozzák meg.
