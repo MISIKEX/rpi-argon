@@ -53,6 +53,8 @@ A tényleges ventilátor-, gomb-, boot- és EEPROM-működés csak a célhardver
 
 ## Külső letöltések és ismételhetőség
 
+Frissítés ellenőrzésekor a két házverzióhoz tartozó telepítőket és az EEPROM-lépést külön vizsgáld. A csomagverziókat a célrendszer tárolójához mérd. Külön azonosítsd a letöltött gyártói fájlok kiadását vagy tartalmi hashét. Ha nincs megbízható összehasonlítási alap, jelezd a hiányt. A vizsgálathoz ne indítsd el a telepítőket.
+
 A `argon1-info` és `argon-eeprom-info` fájlok Bash-indítóreceptek:
 a megfelelő scriptet a GitHub `main` ágáról ideiglenes fájlba töltik,
 majd `sudo bash` alatt futtatják. Az `EXIT` csapda kilépéskor csak az adott
